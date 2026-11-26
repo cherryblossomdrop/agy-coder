@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="12" y1="12" x2="116" y2="116" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#1E293B"/>
+    </linearGradient>
+    <linearGradient id="wire" x1="36" y1="36" x2="92" y2="92" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
+  </defs>
+  <rect x="12" y="12" width="104" height="104" rx="24" fill="url(#bg)" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="2"/>
+  <rect x="26" y="28" width="76" height="26" rx="8" fill="#111827" stroke="#38BDF8" stroke-width="2.2"/>
+  <circle cx="38" cy="41" r="4.5" fill="#38BDF8"/>
+  <path d="M50 38H88M50 44H74" stroke="#94A3B8" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M64 54V72M58 67L64 73L70 67" stroke="url(#wire)" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="26" y="74" width="76" height="28" rx="8" fill="#111827" stroke="#34D399" stroke-width="2.2"/>
+  <path d="M44 83L37 88L44 93M54 83L61 88L54 93M51 82L47 94" stroke="#34D399" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M70 88H90" stroke="#94A3B8" stroke-width="2.2" stroke-linecap="round"/>
+</svg>

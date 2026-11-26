@@ -1,0 +1,18 @@
+{
+  "name": "agy-coder",
+  "displayName": "Agy Coder",
+  "version": "1.0.0",
+  "description": "Context-isolated Orchestrator + coder subagent workflow for Antigravity: separates read-only architectural planning and diff review in the main agent from scoped code implementation and verification in an independent coder subagent.",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "cherryblossomdrop",
+    "url": "https://github.com/cherryblossomdrop"
+  },
+  "homepage": "https://github.com/cherryblossomdrop/agy-coder",
+  "repository": "https://github.com/cherryblossomdrop/agy-coder",
+  "suggestedPrompts": [
+    "Verify agy-coder plugin status and context isolation configuration",
+    "Analyze this requirement as Orchestrator and delegate implementation to coder",
+    "Split this multi-module task into disjoint parallel coder work orders"
+  ]
+}
